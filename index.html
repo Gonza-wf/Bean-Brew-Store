@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bean & Brew — Café de Especialidad con Suscripción y Trazabilidad Total</title>
+    <meta name="description" content="Descubre cafés de especialidad con trazabilidad total. Suscríbete y recibe granos frescos tostados bajo pedido. Origen, altura, proceso y notas de cata en cada bolsa. Envío gratis." />
+    <meta name="keywords" content="café especialidad, suscripción café, café origen, granos frescos, café filtro, espresso, café trazabilidad, comprar café online" />
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Bean & Brew" />
+    <meta name="theme-color" content="#d97706" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Bean & Brew" />
+    <meta property="og:title" content="Bean & Brew — Café de Especialidad con Suscripción" />
+    <meta property="og:description" content="De la finca a tu taza en menos de 72 horas. Trazabilidad total, perfiles de sabor únicos y suscripciones dinámicas." />
+    <meta property="og:url" content="https://beanandbrew.com" />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1200&q=80" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Bean & Brew — Café de Especialidad" />
+    <meta name="twitter:description" content="Café tostado bajo pedido con trazabilidad total. Suscripción flexible desde €13.99/entrega." />
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1200&q=80" />
+
+    <!-- Schema.org — Organization + WebSite -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://beanandbrew.com/#organization",
+          "name": "Bean & Brew",
+          "url": "https://beanandbrew.com",
+          "description": "Tienda de café de especialidad con suscripciones dinámicas y trazabilidad total de campo a taza.",
+          "priceRange": "$$",
+          "email": "hola@beanandbrew.com",
+          "sameAs": [
+            "https://instagram.com/beanandbrew",
+            "https://twitter.com/beanandbrew"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://beanandbrew.com/#website",
+          "url": "https://beanandbrew.com",
+          "name": "Bean & Brew",
+          "publisher": { "@id": "https://beanandbrew.com/#organization" },
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://beanandbrew.com/shop?q={search_term_string}",
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "Store",
+          "@id": "https://beanandbrew.com/#store",
+          "name": "Bean & Brew",
+          "description": "Tienda online de café de especialidad con trazabilidad total",
+          "url": "https://beanandbrew.com",
+          "currenciesAccepted": "EUR",
+          "paymentAccepted": "Credit Card, PayPal",
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Cafés de Especialidad y Accesorios"
+          }
+        }
+      ]
+    }
+    </script>
+
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://images.unsplash.com" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
